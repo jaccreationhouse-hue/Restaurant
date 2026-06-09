@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABC — Fine Dining Restaurant</title>
+  <meta name="description" content="ABC offers an exquisite fine dining experience with curated menus, premium ingredients, and a warm ambiance. Reserve your table today." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#home" class="nav-logo">AB<span>C</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn nav-reserve">Reserve</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="images/hero-bg.png" alt="Restaurant interior" />
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="section-tag">✦ Welcome to ABC</span>
+        <h1>Where Every Meal Becomes a <em>Memory</em></h1>
+        <p>Experience the art of fine dining with our carefully crafted dishes, premium ingredients sourced worldwide, and an ambiance designed for unforgettable moments.</p>
+        <div class="hero-btns">
+          <a href="#services" class="btn btn-filled">Explore Menu ↓</a>
+          <a href="#contact" class="btn">Book a Table</a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <h3>15+</h3>
+            <p>Years Experience</p>
+          </div>
+          <div class="hero-stat">
+            <h3>50+</h3>
+            <p>Signature Dishes</p>
+          </div>
+          <div class="hero-stat">
+            <h3>10K+</h3>
+            <p>Happy Guests</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image animate fade-up">
+          <img src="images/about.png" alt="Our chef preparing a signature dish" />
+          <div class="about-badge">
+            <h4>★ 4.9</h4>
+            <p>Rating</p>
+          </div>
+        </div>
+        <div class="about-content animate slide-right">
+          <span class="section-tag">Our Story</span>
+          <h2 class="section-title">A Legacy of Flavor & Passion</h2>
+          <p class="section-desc">Founded in 2010, ABC was born from a passion for culinary excellence. Our award-winning chefs combine traditional techniques with modern innovation, creating dishes that tell a story with every bite.</p>
+          <p class="section-desc" style="margin-top: 16px;">We believe dining is more than just food — it's an experience. From our hand-picked ingredients to our warm hospitality, every detail is crafted to perfection.</p>
+          <div class="about-features">
+            <div class="about-feature">
+              <span class="icon">🌿</span>
+              <span>Farm Fresh Ingredients</span>
+            </div>
+            <div class="about-feature">
+              <span class="icon">👨‍🍳</span>
+              <span>Award-Winning Chefs</span>
+            </div>
+            <div class="about-feature">
+              <span class="icon">🍷</span>
+              <span>Premium Wine Selection</span>
+            </div>
+            <div class="about-feature">
+              <span class="icon">🎵</span>
+              <span>Live Jazz Evenings</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn">Make a Reservation</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="services-header animate fade-up">
+        <span class="section-tag">What We Offer</span>
+        <h2 class="section-title">Our Signature Services</h2>
+        <p class="section-desc">From intimate dinners to grand celebrations, we bring culinary artistry to every occasion with passion and precision.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card animate fade-up" style="animation-delay: 0.1s;">
+          <div class="service-card-img">
+            <img src="images/dish-1.png" alt="Fine dining dish" />
+            <div class="overlay"></div>
+          </div>
+          <div class="service-card-body">
+            <h3>Fine Dining</h3>
+            <p>An exquisite multi-course dining experience featuring seasonal menus, premium cuts, and artistic plating by our master chef.</p>
+            <div class="price">From $89 <span>/ person</span></div>
+          </div>
+        </div>
+        <div class="service-card animate fade-up" style="animation-delay: 0.25s;">
+          <div class="service-card-img">
+            <img src="images/dish-2.png" alt="Seafood specialty" />
+            <div class="overlay"></div>
+          </div>
+          <div class="service-card-body">
+            <h3>Private Events</h3>
+            <p>Host your special occasions in our elegant private dining rooms with customized menus, dedicated staff, and a bespoke experience.</p>
+            <div class="price">From $120 <span>/ person</span></div>
+          </div>
+        </div>
+        <div class="service-card animate fade-up" style="animation-delay: 0.4s;">
+          <div class="service-card-img">
+            <img src="images/dish-3.png" alt="Dessert specialty" />
+            <div class="overlay"></div>
+          </div>
+          <div class="service-card-body">
+            <h3>Catering Service</h3>
+            <p>Bring the ABC experience to your venue. Our catering team delivers gourmet cuisine for corporate events, weddings, and more.</p>
+            <div class="price">From $65 <span>/ person</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OFFER BANNER ===== -->
+  <section class="offer-banner">
+    <div class="container animate scale-in">
+      <span class="section-tag">Special Offer</span>
+      <h2>Enjoy 20% Off Your <em>First Visit</em></h2>
+      <p>Join us for an unforgettable dining experience. Use code WELCOME20 when you book your reservation online.</p>
+      <a href="#contact" class="btn btn-filled">Claim Your Offer</a>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info animate slide-left">
+          <span class="section-tag">Get in Touch</span>
+          <h2 class="section-title">We'd Love to Hear From You</h2>
+          <p class="section-desc">Whether you want to reserve a table, plan a private event, or just say hello — we're here for you.</p>
+          <div class="info-item">
+            <div class="info-icon">📍</div>
+            <div class="info-text">
+              <h4>Visit Us</h4>
+              <p>42 Gourmet Avenue, Downtown<br/>New York, NY 10012</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">📞</div>
+            <div class="info-text">
+              <h4>Call Us</h4>
+              <p>+1 (212) 555-7890</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">✉️</div>
+            <div class="info-text">
+              <h4>Email Us</h4>
+              <p>hello@abcrestaurant.com</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">ig</a>
+            <a href="#" class="social-link" aria-label="Twitter">x</a>
+            <a href="#" class="social-link" aria-label="YouTube">yt</a>
+          </div>
+        </div>
+        <div class="contact-form-wrapper animate slide-right">
+          <h3>Reserve a Table</h3>
+          <p>Fill in your details and we'll confirm your booking within 24 hours.</p>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" placeholder="John" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" placeholder="Doe" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="john@example.com" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" placeholder="+1 (212) 555-0000" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="date">Preferred Date</label>
+                <input type="date" id="date" required />
+              </div>
+              <div class="form-group">
+                <label for="guests">Number of Guests</label>
+                <select id="guests">
+                  <option value="">Select guests</option>
+                  <option>1 - 2 Guests</option>
+                  <option>3 - 4 Guests</option>
+                  <option>5 - 6 Guests</option>
+                  <option>7+ Guests</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Special Requests</label>
+              <textarea id="message" placeholder="Any dietary preferences, celebrations, or seating requests..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-filled form-submit">Send Reservation Request</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo">AB<span>C</span></a>
+          <p>An exquisite fine dining destination where every dish tells a story. Crafted with passion, served with love.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook">f</a>
+            <a href="#" class="social-link" aria-label="Instagram">ig</a>
+            <a href="#" class="social-link" aria-label="Twitter">x</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#services">Our Services</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#services">Fine Dining</a>
+          <a href="#services">Private Events</a>
+          <a href="#services">Catering</a>
+          <a href="#contact">Reservations</a>
+        </div>
+        <div class="footer-col footer-hours">
+          <h4>Opening Hours</h4>
+          <p><span>Mon - Fri:</span> 11:00 AM – 11:00 PM</p>
+          <p><span>Saturday:</span> 10:00 AM – 12:00 AM</p>
+          <p><span>Sunday:</span> 10:00 AM – 10:00 PM</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AB<span>C</span>. All rights reserved. Crafted with ♥</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JAVASCRIPT ===== -->
+  <script>
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Mobile menu
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('active');
+      navLinks.classList.toggle('open');
+    });
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('active');
+        navLinks.classList.remove('open');
+      });
+    });
+
+    // Active link on scroll
+    const sections = document.querySelectorAll('section[id]');
+    const navAnchors = document.querySelectorAll('.nav-links a');
+    window.addEventListener('scroll', () => {
+      let current = '';
+      sections.forEach(section => {
+        const top = section.offsetTop - 120;
+        if (window.scrollY >= top) current = section.getAttribute('id');
+      });
+      navAnchors.forEach(a => {
+        a.classList.remove('active');
+        if (a.getAttribute('href') === '#' + current) a.classList.add('active');
+      });
+    });
+
+    // Scroll animations
+    const animElements = document.querySelectorAll('.animate');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    animElements.forEach(el => observer.observe(el));
+
+    // Form submit
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const btn = e.target.querySelector('.form-submit');
+      btn.textContent = '✓ Reservation Sent!';
+      btn.style.background = '#2a9d3a';
+      btn.style.borderColor = '#2a9d3a';
+      setTimeout(() => {
+        btn.textContent = 'Send Reservation Request';
+        btn.style.background = '';
+        btn.style.borderColor = '';
+        e.target.reset();
+      }, 3000);
+    });
+  </script>
+
+</body>
+</html>
